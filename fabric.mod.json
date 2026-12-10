@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "glitchteleport",
+  "version": "${version}",
+  "name": "Glitch Teleport",
+  "description": "An Enderman-style glitch power: teleport to the block you are looking at, with a purple and black digital breakup, distortion and a short cooldown.",
+  "authors": ["Glitch Teleport contributors"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.glitchteleport.GlitchTeleportMod"],
+    "client": ["com.glitchteleport.client.GlitchTeleportClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "key.category.glitchteleport.main": "Glitch Teleport",
+  "key.glitchteleport.teleport": "Glitch Teleport",
+  "glitchteleport.msg.cooldown": "Glitch Teleport is recharging",
+  "glitchteleport.msg.no_target": "No safe spot to glitch to in range",
+  "glitchteleport.msg.no_server": "This server does not have Glitch Teleport installed"
+}
